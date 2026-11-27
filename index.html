@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prajwal — Robotics Software Engineer</title>
+    <meta name="description" content="Prajwal, senior robotics software engineer. ROS2, TensorRT, NVIDIA Jetson." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A4%96%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="scene" aria-hidden="true"></canvas>
+
+    <header class="nav">
+      <a class="nav-brand" href="#home">Prajwal</a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-text">
+          <p class="eyebrow" data-reveal>Senior Robotics Software Engineer</p>
+          <h1 data-reveal>Prajwal</h1>
+          <p class="lede" data-reveal>
+            I teach machines to see and act in the real world — ROS2, TensorRT and NVIDIA Jetson, deployed on robots in the field.
+          </p>
+          <div class="pill-row" id="hero-pills" data-reveal role="group" aria-label="Skills — click to filter experience"></div>
+        </div>
+      </section>
+
+      <section id="about" class="panel reveal">
+        <h2>About</h2>
+        <p>
+          Robotics software engineer with 4+ years of experience taking perception and control systems from
+          notebook to robot. I work across the whole stack: ROS2 orchestration, industrial CAN buses,
+          deep-learning vision pipelines on Jetson, sensor integration, Azure and AWS backends, Qt and web
+          operator interfaces, and the embedded Linux tooling that keeps machines running in the field. 1,100+ commits and counting.
+        </p>
+      </section>
+
+      <section id="experience" class="panel reveal">
+        <h2>Experience</h2>
+        <div class="pill-groups" id="experience-pills" role="group" aria-label="Filter experience by skill"></div>
+        <div class="cards" id="experience-cards" aria-live="polite"></div>
+      </section>
+
+      <section id="contact" class="panel reveal">
+        <h2>Contact</h2>
+        <p>Open to interesting robotics problems.</p>
+        <div class="pill-row" id="contact-links"></div>
+      </section>
+    </main>
+
+    <footer class="footer">© <span id="year"></span> Prajwal</footer>
+
+    <script type="module" src="/src/page.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
