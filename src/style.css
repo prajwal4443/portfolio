@@ -219,3 +219,15 @@ h1 {
 .hobby-grid li:hover { transform: translateY(-3px); border-color: var(--accent); }
 .hobby-icon { font-size: 1.4rem; }
 @media (prefers-reduced-motion: reduce) { .hobby-grid li { transition: none; } .hobby-grid li:hover { transform: none; } }
+
+.nav-toggle { display: none; }
+@media (max-width: 640px) {
+  .nav-toggle { display: flex; flex-direction: column; justify-content: center; gap: 5px; width: 2.5rem; height: 2.5rem; padding: 0.55rem; background: none; border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 10px; cursor: pointer; }
+  .nav-toggle span { display: block; height: 2px; background: var(--fg); border-radius: 2px; transition: transform 0.25s ease, opacity 0.25s ease; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 0.5rem clamp(1.5rem, 6vw, 6rem) 1rem; background: rgba(5, 7, 11, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); }
+  .nav nav.open { display: flex; }
+  .nav nav a { padding: 0.9rem 0; font-size: 0.95rem; }
+}
