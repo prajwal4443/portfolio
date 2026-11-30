@@ -213,3 +213,9 @@ h1 {
   #hero-pills .pill { animation: none; }
   .tag-list span, .card:hover .tag-list span { transition: none; transform: none; }
 }
+
+.hobby-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 0.8rem; margin-top: 1.4rem; }
+.hobby-grid li { display: flex; align-items: center; gap: 0.7rem; padding: 0.8rem 1rem; border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); border-radius: 14px; background: color-mix(in srgb, var(--accent) 6%, transparent); transition: transform 0.25s ease, border-color 0.25s ease; }
+.hobby-grid li:hover { transform: translateY(-3px); border-color: var(--accent); }
+.hobby-icon { font-size: 1.4rem; }
+@media (prefers-reduced-motion: reduce) { .hobby-grid li { transition: none; } .hobby-grid li:hover { transform: none; } }
