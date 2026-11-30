@@ -230,7 +230,7 @@ export function setupPage() {
         }
       }
     },
-    { threshold: 0.15 },
+    { threshold: 0, rootMargin: '0px 0px -10% 0px' },
   )
   for (const section of document.querySelectorAll('.reveal')) revealObserver.observe(section)
 }
