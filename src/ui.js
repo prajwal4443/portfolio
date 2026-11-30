@@ -1,7 +1,7 @@
 // Edit this file to change the page content. Empty profile links are hidden.
 const profileLinks = [
   { label: 'GitHub', href: '' },
-  { label: 'LinkedIn', href: '' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/prajwal-naik-915161ab/' },
   { label: 'Email', href: '' },
 ]
 
