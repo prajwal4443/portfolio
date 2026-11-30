@@ -77,7 +77,7 @@ const experienceEntries = [
   },
   {
     title: 'Debugging hard-to-reproduce faults',
-    summary: '100+ bug-fix commits, many of them concurrency faults found on real machines: reconnect races, a startup race that stranded a connection for good, a deadlock on controller commands and a stop/resume race. Each one is reproduced, isolated to a root cause, then fixed.',
+    summary: 'Many bug fixes, a lot of them concurrency faults found on real machines: reconnect races, a startup race that stranded a connection for good, a deadlock on controller commands and a stop/resume race. Each one is reproduced, isolated to a root cause, then fixed.',
     tags: ['Debugging', 'Python', 'C++', 'ROS2'],
   },
   {
